@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "615983802777",
+    "project_id": "fir-data-cleaner",
+    "storage_bucket": "fir-data-cleaner.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:615983802777:android:946aafd990c727de64cb08",
+        "android_client_info": {
+          "package_name": "com.example.firebase_data_cleaner"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBbByjZG0Bqu9kBs43h26By4LxrD5NQ038"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
